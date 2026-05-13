@@ -1,6 +1,6 @@
 # Priv AMT
 
-O **Priv AMT** é uma plataforma segura desenvolvida para compartilhamento de senhas e informações sensíveis com clientes de forma prática e protegida.
+O **Priv AMT** é uma plataforma segura com base no PrivateBin para compartilhamento de senhas e informações sensíveis com clientes de forma prática e protegida.
 
 O sistema permite o envio temporário e criptografado de credenciais, garantindo maior segurança no processo de comunicação e reduzindo riscos relacionados ao envio de senhas por e-mail ou aplicativos de mensagem.
 
